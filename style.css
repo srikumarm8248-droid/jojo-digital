@@ -1,0 +1,529 @@
+/* =========================================
+   1. Colors, Fonts & Base Setup
+   ========================================= */
+:root {
+  --bg-dark: #01010a;
+  --bg-navy: #000d1d;
+  --bg-card: #0b1220;
+  --accent-ice: #9ac3d0;
+  --accent-amber: #e4b79c;
+  --btn-bg: #090c12;
+  --btn-hover: #2c6a73;
+  --text-main: #f4f7f9;
+  --text-muted: rgba(244, 247, 249, 0.82);
+  --border: rgba(154, 195, 208, 0.22);
+  --font-title: "Cinzel", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg-dark);
+  color: var(--text-main);
+  font-family: var(--font-body);
+}
+
+body {
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Visible keyboard focus ring */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent-ice);
+  outline-offset: 2px;
+}
+
+/* =========================================
+   2. Navigation Bar & Mobile Menu
+   ========================================= */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  background: rgba(1, 1, 10, 0.92);
+  border-bottom: 1px solid var(--border);
+}
+
+.brand {
+  color: var(--text-main);
+  text-decoration: none;
+  font-family: var(--font-title);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+.menu-btn {
+  background: var(--btn-bg);
+  color: var(--text-main);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.nav-menu {
+  display: none;
+}
+
+.nav-menu.open {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: #050912;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--btn-bg);
+  color: var(--text-main);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.nav-menu a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.nav-menu a:hover {
+  color: var(--accent-ice);
+}
+
+/* =========================================
+   3. Layout Containers & Typography
+   ========================================= */
+.container {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 18px;
+  text-align: center;
+}
+
+.narrow {
+  max-width: 760px;
+}
+
+.section {
+  padding: 72px 0;
+  background: var(--bg-dark);
+}
+
+.section-alt {
+  background: var(--bg-navy);
+}
+
+.eyebrow {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--accent-ice);
+  margin-bottom: 10px;
+}
+
+h1, h2 {
+  font-family: var(--font-title);
+  font-size: clamp(1.9rem, 4.5vw, 3.3rem);
+  line-height: 1.12;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+h3 {
+  font-family: var(--font-title);
+  font-size: 1.05rem;
+  color: var(--accent-ice);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  max-width: 56ch;
+  margin: 0 auto 28px;
+}
+
+/* =========================================
+   4. Hero & Services (with Background Images)
+   ========================================= */
+.hero {
+  min-height: 82vh;
+  display: flex;
+  align-items: center;
+  padding: 72px 0;
+  background:
+    linear-gradient(rgba(1, 1, 10, 0.55), rgba(1, 1, 10, 0.85)),
+    url("images/hero-sky.jpg") center / cover no-repeat;
+}
+
+.hero .eyebrow {
+  color: var(--accent-amber);
+}
+
+.services-section {
+  padding: 80px 0;
+  background:
+    linear-gradient(rgba(1, 1, 10, 0.85), rgba(0, 13, 29, 0.72), rgba(1, 1, 10, 0.92)),
+    url("images/cavern-bg.jpg") center / cover no-repeat;
+}
+
+/* =========================================
+   5. Buttons & Cards
+   ========================================= */
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 26px;
+  border-radius: 999px;
+  background: var(--btn-bg);
+  border: 1px solid var(--border);
+  color: var(--text-main);
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background: var(--btn-hover);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: rgba(9, 12, 18, 0.65);
+}
+
+.btn-small {
+  padding: 9px 18px;
+  font-size: 0.74rem;
+}
+
+.grid-2,
+.grid-3,
+.grid-4 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  text-align: left;
+}
+
+.card {
+  background: rgba(11, 18, 32, 0.82);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.card .btn {
+  align-self: flex-start;
+}
+
+.step {
+  font-family: var(--font-title);
+  color: var(--accent-amber);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+/* =========================================
+   6. Work Cards, FAQ & Form
+   ========================================= */
+.work-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.work-image {
+  position: relative;
+  aspect-ratio: 16 / 9;
+}
+
+.work-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(1, 1, 10, 0.85);
+  border: 1px solid var(--border);
+  color: var(--accent-ice);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+}
+
+.work-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.work-body p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.tools {
+  color: var(--accent-ice) !important;
+  font-size: 0.8rem !important;
+}
+
+.work-body .btn {
+  align-self: flex-start;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.faq-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.faq-item summary {
+  cursor: pointer;
+  font-family: var(--font-title);
+  color: var(--accent-ice);
+  font-weight: 600;
+}
+
+.faq-item p {
+  margin-top: 10px;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.form-box {
+  background: rgba(11, 18, 32, 0.85);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 22px;
+  text-align: left;
+  margin-bottom: 24px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.field label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-ice);
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #040810;
+  color: var(--text-main);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: rgba(244, 247, 249, 0.68);
+}
+
+.form-error {
+  color: #f29b9b;
+  font-size: 0.88rem;
+  margin-bottom: 12px;
+}
+
+.form-status {
+  margin-top: 12px;
+  font-size: 0.88rem;
+  color: var(--accent-ice);
+}
+
+.form-status a {
+  color: var(--text-main);
+}
+
+/* =========================================
+   7. Footer, Floating WhatsApp & Fade-In
+   ========================================= */
+.footer {
+  padding: 24px 18px 80px;
+  text-align: center;
+  border-top: 1px solid var(--border);
+  color: rgba(244, 247, 249, 0.65);
+  font-size: 0.82rem;
+}
+
+.wa-float {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 40;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: #13393e;
+  border: 1px solid var(--border);
+  color: var(--text-main);
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.wa-float:hover {
+  background: var(--btn-hover);
+}
+
+.wa-float.hide {
+  display: none;
+}
+
+/* Scroll fade-in animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =========================================
+   8. Tablet & Desktop Layout (>= 768px)
+   ========================================= */
+@media (min-width: 768px) {
+  .menu-btn,
+  .close-btn {
+    display: none;
+  }
+
+  .nav-menu {
+    display: flex;
+    gap: 22px;
+  }
+
+  .nav-menu a {
+    font-size: 0.78rem;
+  }
+
+  .btn-group {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .footer {
+    padding: 24px 18px;
+  }
+}
+
+/* Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .fade-in {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .btn {
+    transition: none;
+  }
+}

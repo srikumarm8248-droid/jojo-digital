@@ -1,0 +1,24 @@
+# Reports, prompts, and reference media
+TEST_REPORT.md
+PROJECT_REPORT.md
+prompts/
+*-master-prompt.md
+*.mp4
+*.webm
+*.mov
+
+# Secrets and environment files
+.env
+.env.*
+*.key
+*.pem
+auth.json
+config.json
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+node_modules/

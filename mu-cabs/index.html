@@ -4,44 +4,101 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>M.U. Cabs | 24/7 Outstation, Local &amp; Airport Taxi in Hosur</title>
-  <meta name="description" content="M.U. Cabs — 24/7 All Over India taxi service based in Hosur, Tamil Nadu. Sedan &amp; SUV Ertiga for one-way, round trip, airport pick-up/drop, and tour packages. Call or WhatsApp +91 7550391290." />
-  <meta name="keywords" content="M.U. Cabs, Hosur taxi, outstation cabs Hosur, airport drop Hosur, Sedan Ertiga cab Hosur, one way cab Tamil Nadu" />
+  <meta name="description" content="M.U. Cabs — 24/7 All Over India taxi service based in Hosur, Tamil Nadu. Sedan &amp; SUV Ertiga for one-way, round trip, local hourly, airport transfers, and tour packages. Call or WhatsApp +91 7550391290." />
+  <meta name="keywords" content="M.U. Cabs, Hosur taxi, outstation cabs Hosur, airport drop Hosur, Sedan Ertiga cab Hosur, Ooty Kodaikanal Coorg cab" />
   <meta name="theme-color" content="#0A0A0E" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23D4AF37'/><text x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='44' fill='%230A0A0E'>MU</text></svg>" />
 
-  <!-- Open Graph -->
+  <!-- Open Graph / Social Preview -->
   <meta property="og:title" content="M.U. Cabs | Your Journey, Our Responsibility" />
   <meta property="og:description" content="24/7 All Over India Cab Service from Hosur. Sedan from ₹14/km &amp; SUV Ertiga from ₹19/km. Book now on +91 7550391290." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://srikumarm8248-droid.github.io/jojo-digital/mu-cabs/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="M.U. Cabs | 24/7 Taxi Service in Hosur" />
+  <meta name="twitter:description" content="Sedan &amp; SUV Ertiga cabs for local, outstation, airport &amp; tour packages. Call +91 7550391290." />
+
+  <!-- LocalBusiness / TaxiService Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TaxiService",
+    "name": "M.U. Cabs",
+    "description": "24/7 All Over India cab service based in Hosur, Tamil Nadu. Sedan and SUV Ertiga for local, outstation, airport transfers, and tour packages.",
+    "telephone": "+91-7550391290",
+    "areaServed": "India",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "[TO FILL]",
+      "addressLocality": "Hosur",
+      "addressRegion": "TN",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  }
+  </script>
 
   <!-- Google Fonts: Syne & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
 
+  <script>
+    // Apply saved or system theme before first paint
+    (function () {
+      const saved = localStorage.getItem('mu_theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const theme = saved || (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+
   <style>
-    :root {
+    :root, [data-theme="dark"] {
       --bg-base: #0A0A0E;
       --bg-surface: #12141C;
-      --glass-bg: rgba(18, 20, 28, 0.72);
-      --glass-border: rgba(212, 175, 55, 0.22);
+      --glass-bg: rgba(18, 20, 28, 0.78);
+      --glass-border: rgba(212, 175, 55, 0.25);
       --gold: #D4AF37;
       --gold-bright: #F5C518;
-      --gold-dim: rgba(212, 175, 55, 0.12);
+      --gold-dim: rgba(212, 175, 55, 0.14);
       --text-main: #F8FAFC;
-      --text-muted: #94A3B8;
+      --text-muted: #A1A9B8;
+      --input-bg: rgba(10, 10, 14, 0.85);
+      --header-bg: rgba(10, 10, 14, 0.9);
       --whatsapp: #25D366;
+      --whatsapp-text: #062111;
       --radius-lg: 20px;
       --radius-md: 14px;
       --radius-pill: 9999px;
-      --shadow-gold: 0 10px 30px -10px rgba(212, 175, 55, 0.25);
+      --shadow-gold: 0 10px 30px -10px rgba(212, 175, 55, 0.22);
+      color-scheme: dark;
     }
 
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
+    [data-theme="light"] {
+      --bg-base: #FAF8F5;
+      --bg-surface: #FFFFFF;
+      --glass-bg: rgba(255, 255, 255, 0.88);
+      --glass-border: rgba(154, 116, 20, 0.25);
+      --gold: #9A7414;
+      --gold-bright: #825F0B;
+      --gold-dim: rgba(154, 116, 20, 0.1);
+      --text-main: #111318;
+      --text-muted: #475569;
+      --input-bg: #F3EFE8;
+      --header-bg: rgba(250, 248, 245, 0.92);
+      --whatsapp: #16A34A;
+      --whatsapp-text: #FFFFFF;
+      --shadow-gold: 0 10px 28px -10px rgba(154, 116, 20, 0.18);
+      color-scheme: light;
     }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     html {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -53,17 +110,13 @@
 
     body {
       overflow-x: hidden;
-      background-image:
-        radial-gradient(circle at 15% 10%, rgba(212, 175, 55, 0.08) 0%, transparent 40%),
-        radial-gradient(circle at 85% 80%, rgba(30, 58, 95, 0.18) 0%, transparent 45%);
-      padding-bottom: 76px; /* Space for mobile sticky bar */
+      background-color: var(--bg-base);
+      color: var(--text-main);
+      padding-bottom: 76px;
+      transition: background-color 0.25s ease, color 0.25s ease;
     }
 
-    @media (min-width: 768px) {
-      body {
-        padding-bottom: 0;
-      }
-    }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
 
     h1, h2, h3, h4, .font-display {
       font-family: 'Syne', sans-serif;
@@ -71,587 +124,298 @@
       line-height: 1.15;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    a { color: inherit; text-decoration: none; }
 
-    .container {
-      width: 100%;
-      max-width: 1140px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
+    .container { width: 100%; max-width: 1140px; margin: 0 auto; padding: 0 18px; }
 
-    /* Glassmorphism Card */
     .glass-card {
       background: var(--glass-bg);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
       border: 1px solid var(--glass-border);
       border-radius: var(--radius-lg);
-      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-    }
-
-    .glass-card:hover {
-      border-color: rgba(212, 175, 55, 0.5);
       box-shadow: var(--shadow-gold);
     }
 
-    /* Gold Gradient Text */
-    .text-gold {
-      background: linear-gradient(135deg, #F5C518 0%, #D4AF37 50%, #FCE68A 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
+    .text-gold { color: var(--gold-bright); }
 
-    /* Buttons */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 10px;
-      padding: 14px 26px;
+      gap: 8px;
+      padding: 12px 20px;
       border-radius: var(--radius-pill);
       font-weight: 700;
-      font-size: 0.95rem;
+      font-size: 0.9rem;
       cursor: pointer;
-      transition: all 0.22s ease;
+      transition: all 0.2s ease;
       border: none;
       text-align: center;
-      min-height: 48px;
+      min-height: 46px;
     }
 
-    .btn-gold {
-      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
-      color: #0A0A0E;
-      box-shadow: 0 6px 20px rgba(212, 175, 55, 0.3);
-    }
-
-    .btn-gold:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 28px rgba(212, 175, 55, 0.45);
-    }
+    .btn-gold { background: var(--gold); color: #FFFFFF; }
+    [data-theme="dark"] .btn-gold { background: linear-gradient(135deg, #F5C518, #D4AF37); color: #0A0A0E; }
+    .btn-gold:hover { filter: brightness(1.08); transform: translateY(-1px); }
 
     .btn-outline {
-      background: rgba(255, 255, 255, 0.04);
+      background: transparent;
       color: var(--text-main);
       border: 1px solid var(--glass-border);
     }
+    .btn-outline:hover { background: var(--gold-dim); border-color: var(--gold); color: var(--gold-bright); }
 
-    .btn-outline:hover {
-      background: var(--gold-dim);
-      border-color: var(--gold);
-      color: var(--gold-bright);
-    }
+    .btn-whatsapp { background: var(--whatsapp); color: var(--whatsapp-text); }
+    .btn-whatsapp:hover { filter: brightness(1.08); transform: translateY(-1px); }
 
-    .btn-whatsapp {
-      background: var(--whatsapp);
-      color: #062111;
-      font-weight: 700;
-    }
-
-    .btn-whatsapp:hover {
-      filter: brightness(1.08);
-      transform: translateY(-2px);
-    }
-
-    /* Header / Navbar */
+    /* Header */
     header {
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(10, 10, 14, 0.85);
+      background: var(--header-bg);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+      border-bottom: 1px solid var(--glass-border);
     }
 
     .nav-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 70px;
+      height: 68px;
+      gap: 10px;
     }
 
-    .brand {
+    .brand { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .brand-icon {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: var(--gold); color: #FFFFFF;
+      display: grid; place-items: center;
+      font-weight: 800; font-family: 'Syne', sans-serif; font-size: 0.9rem;
+    }
+    [data-theme="dark"] .brand-icon { background: linear-gradient(135deg, #F5C518, #D4AF37); color: #0A0A0E; }
+    .brand-name { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.12rem; line-height: 1; display: block; }
+    .brand-sub { font-size: 0.68rem; color: var(--gold-bright); letter-spacing: 0.06em; text-transform: uppercase; }
+
+    .nav-links { display: none; gap: 18px; font-size: 0.86rem; font-weight: 600; color: var(--text-muted); }
+    .nav-links a:hover { color: var(--gold-bright); }
+
+    .nav-right { display: flex; align-items: center; gap: 8px; }
+    .pill-btn {
+      padding: 7px 11px;
+      border-radius: var(--radius-pill);
+      background: var(--gold-dim);
+      border: 1px solid var(--glass-border);
+      color: var(--gold-bright);
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .nav-cta { display: none; }
+    @media (min-width: 960px) {
+      .nav-links { display: flex; }
+      .nav-cta { display: inline-flex; padding: 9px 16px; min-height: 40px; font-size: 0.84rem; }
+    }
+
+    /* Sections */
+    section { padding: 52px 0; }
+    @media (min-width: 768px) { section { padding: 72px 0; } }
+
+    .section-header { text-align: center; max-width: 660px; margin: 0 auto 34px; }
+    .section-badge {
+      display: inline-block;
+      padding: 5px 13px;
+      border-radius: var(--radius-pill);
+      background: var(--gold-dim);
+      border: 1px solid var(--glass-border);
+      color: var(--gold-bright);
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+    .section-title { font-size: clamp(1.65rem, 4vw, 2.4rem); margin-bottom: 10px; }
+    .section-desc { color: var(--text-muted); font-size: 0.95rem; }
+
+    /* Hero */
+    .hero { padding: 44px 0 52px; }
+    @media (min-width: 768px) { .hero { padding: 68px 0 72px; } }
+    .hero-grid { display: grid; gap: 28px; align-items: center; }
+    @media (min-width: 960px) { .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 40px; } }
+
+    .hero-title { font-size: clamp(1.8rem, 4.8vw, 3.3rem); font-weight: 800; margin-bottom: 14px; overflow-wrap: break-word; }
+    .hero-subtitle { font-size: 1rem; color: var(--text-muted); margin-bottom: 22px; max-width: 520px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.85rem; color: var(--text-muted); }
+
+    /* 3-Step Booking Widget */
+    .booking-widget { padding: 24px; }
+    .trip-tabs {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+    @media (min-width: 480px) { .trip-tabs { grid-template-columns: repeat(4, 1fr); } }
+
+    .trip-tab {
+      padding: 9px 8px;
+      border-radius: 10px;
+      border: 1px solid var(--glass-border);
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .trip-tab.active {
+      background: var(--gold);
+      color: #FFFFFF;
+      border-color: var(--gold);
+    }
+    [data-theme="dark"] .trip-tab.active { color: #0A0A0E; }
+
+    .step-indicator {
       display: flex;
+      justify-content: space-between;
+      margin-bottom: 16px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--glass-border);
+      padding-bottom: 10px;
+    }
+    .step-indicator span.active { color: var(--gold-bright); }
+
+    .form-step { display: none; }
+    .form-step.active { display: block; }
+
+    .form-grid { display: grid; gap: 12px; grid-template-columns: 1fr; }
+    @media (min-width: 560px) {
+      .form-grid { grid-template-columns: repeat(2, 1fr); }
+      .form-grid .full-width { grid-column: 1 / -1; }
+    }
+
+    .form-group label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--text-muted); margin-bottom: 5px; }
+    .form-control {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 10px;
+      background: var(--input-bg);
+      border: 1px solid var(--glass-border);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+    }
+    .form-control:focus { border-color: var(--gold-bright); }
+    .field-error { color: #EF4444; font-size: 0.76rem; font-weight: 600; margin-top: 4px; display: none; }
+    .field-error.visible { display: block; }
+
+    .seat-pills { display: flex; gap: 8px; }
+    .seat-pill {
+      flex: 1;
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid var(--glass-border);
+      background: transparent;
+      color: var(--text-main);
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .seat-pill.active { background: var(--gold-dim); border-color: var(--gold); color: var(--gold-bright); }
+
+    .step-actions { display: flex; gap: 10px; margin-top: 16px; }
+    .step-actions .btn { flex: 1; }
+
+    .fare-box {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--gold-dim);
+      border: 1px solid var(--glass-border);
+      display: flex;
+      justify-content: space-between;
       align-items: center;
       gap: 10px;
     }
 
-    .brand-icon {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
-      display: grid;
-      place-items: center;
-      color: #0A0A0E;
-      font-weight: 800;
-      font-family: 'Syne', sans-serif;
-      font-size: 0.95rem;
-    }
+    /* Grids */
+    .grid-2 { display: grid; gap: 20px; grid-template-columns: 1fr; }
+    @media (min-width: 768px) { .grid-2 { grid-template-columns: repeat(2, 1fr); } }
 
-    .brand-text {
-      display: flex;
-      flex-direction: column;
-    }
+    .grid-3 { display: grid; gap: 18px; grid-template-columns: 1fr; }
+    @media (min-width: 640px) { .grid-3 { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 960px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
 
-    .brand-name {
-      font-family: 'Syne', sans-serif;
-      font-weight: 800;
-      font-size: 1.25rem;
-      line-height: 1;
-    }
-
-    .brand-sub {
-      font-size: 0.72rem;
-      color: var(--gold);
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-
-    .nav-links {
-      display: none;
-      gap: 28px;
-      font-size: 0.92rem;
-      font-weight: 500;
-      color: var(--text-muted);
-    }
-
-    .nav-links a:hover {
-      color: var(--gold-bright);
-    }
-
-    .nav-cta {
-      display: none;
-    }
-
-    @media (min-width: 768px) {
-      .nav-links {
-        display: flex;
-      }
-      .nav-cta {
-        display: inline-flex;
-        padding: 10px 20px;
-        min-height: 42px;
-        font-size: 0.88rem;
-      }
-    }
-
-    /* Section Spacing */
-    section {
-      padding: 64px 0;
-    }
-
-    @media (min-width: 768px) {
-      section {
-        padding: 88px 0;
-      }
-    }
-
-    .section-header {
-      text-align: center;
-      max-width: 640px;
-      margin: 0 auto 44px;
-    }
-
-    .section-badge {
-      display: inline-block;
-      padding: 6px 14px;
-      border-radius: var(--radius-pill);
-      background: var(--gold-dim);
-      border: 1px solid rgba(212, 175, 55, 0.3);
-      color: var(--gold-bright);
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-bottom: 14px;
-    }
-
-    .section-title {
-      font-size: clamp(1.85rem, 4vw, 2.75rem);
-      margin-bottom: 12px;
-    }
-
-    .section-desc {
-      color: var(--text-muted);
-      font-size: 1rem;
-    }
-
-    /* Hero */
-    .hero {
-      padding: 56px 0 64px;
-      position: relative;
-    }
-
-    @media (min-width: 768px) {
-      .hero {
-        padding: 84px 0 88px;
-      }
-    }
-
-    .hero-grid {
-      display: grid;
-      gap: 36px;
-      align-items: center;
-    }
-
-    @media (min-width: 960px) {
-      .hero-grid {
-        grid-template-columns: 1.15fr 0.85fr;
-        gap: 48px;
-      }
-    }
-
-    .hero-title {
-      font-size: clamp(1.85rem, 5.5vw, 3.75rem);
-      font-weight: 800;
-      margin-bottom: 18px;
-      overflow-wrap: break-word;
-    }
-
-    .hero-subtitle {
-      font-size: 1.08rem;
-      color: var(--text-muted);
-      margin-bottom: 28px;
-      max-width: 540px;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 28px;
-    }
-
-    .hero-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 18px;
-      font-size: 0.88rem;
-      color: var(--text-muted);
-    }
-
-    .hero-meta span {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .hero-card {
-      padding: 28px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero-card::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, transparent, var(--gold-bright), transparent);
-    }
-
-    .quick-fare-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 16px 0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    }
-
-    .quick-fare-row:last-of-type {
-      border-bottom: none;
-    }
-
-    .fare-price {
-      font-family: 'Syne', sans-serif;
-      font-size: 1.45rem;
-      font-weight: 800;
-      color: var(--gold-bright);
-    }
-
-    /* Fleet & Tariff */
-    .tariff-grid {
-      display: grid;
-      gap: 24px;
-    }
-
-    @media (min-width: 768px) {
-      .tariff-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    .tariff-card {
-      padding: 32px 28px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .tariff-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      margin-bottom: 22px;
-    }
-
-    .tariff-name {
-      font-size: 1.6rem;
-      font-weight: 800;
-    }
-
+    .card-pad { padding: 24px 20px; }
+    .tariff-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px; gap: 8px; }
+    .tariff-name { font-size: 1.35rem; font-weight: 800; }
     .tariff-tag {
-      padding: 4px 12px;
-      border-radius: var(--radius-pill);
-      background: var(--gold-dim);
-      color: var(--gold-bright);
-      font-size: 0.78rem;
-      font-weight: 700;
+      padding: 4px 10px; border-radius: var(--radius-pill);
+      background: var(--gold-dim); color: var(--gold-bright);
+      font-size: 0.74rem; font-weight: 700; white-space: nowrap;
     }
 
     .rate-box {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(255, 255, 255, 0.07);
+      background: var(--input-bg);
+      border: 1px solid var(--glass-border);
       border-radius: var(--radius-md);
-      padding: 16px 18px;
-      margin-bottom: 14px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
       display: flex;
       justify-content: space-between;
       align-items: center;
     }
+    .rate-label { font-weight: 600; font-size: 0.92rem; }
+    .rate-sub { display: block; font-size: 0.76rem; color: var(--text-muted); }
+    .rate-value { font-family: 'Syne', sans-serif; font-size: 1.35rem; font-weight: 800; color: var(--gold-bright); }
 
-    .rate-label {
-      font-weight: 600;
-      font-size: 0.98rem;
-    }
+    .spec-list { list-style: none; margin-top: 12px; display: grid; gap: 8px; font-size: 0.88rem; color: var(--text-muted); }
+    .spec-list li strong { color: var(--text-main); }
 
-    .rate-sub {
-      display: block;
-      font-size: 0.8rem;
-      color: var(--text-muted);
-    }
-
-    .rate-value {
-      font-family: 'Syne', sans-serif;
-      font-size: 1.5rem;
-      font-weight: 800;
-      color: var(--gold-bright);
-    }
-
-    .tariff-note {
-      margin-top: 24px;
-      text-align: center;
-      padding: 14px 20px;
+    /* FAQ & Legal */
+    .faq-list { display: grid; gap: 12px; max-width: 800px; margin: 0 auto; }
+    details.faq-item {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
       border-radius: var(--radius-md);
-      background: rgba(212, 175, 55, 0.08);
-      border: 1px dashed rgba(212, 175, 55, 0.35);
-      font-size: 0.92rem;
-      color: var(--gold-bright);
-      font-weight: 600;
+      padding: 15px 18px;
     }
+    details.faq-item summary { font-weight: 700; cursor: pointer; list-style: none; }
+    details.faq-item p { margin-top: 8px; font-size: 0.9rem; color: var(--text-muted); }
 
-    /* Services Grid */
-    .services-grid {
-      display: grid;
-      gap: 20px;
-      grid-template-columns: 1fr;
-    }
+    .map-frame { width: 100%; height: 260px; border: 0; border-radius: var(--radius-md); }
 
-    @media (min-width: 640px) {
-      .services-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media (min-width: 960px) {
-      .services-grid {
-        grid-template-columns: repeat(4, 1fr);
-      }
-    }
-
-    .service-card {
-      padding: 26px 22px;
-      text-align: left;
-    }
-
-    .service-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 12px;
-      background: var(--gold-dim);
-      border: 1px solid rgba(212, 175, 55, 0.25);
-      display: grid;
-      place-items: center;
-      color: var(--gold-bright);
-      margin-bottom: 18px;
-    }
-
-    .service-card h3 {
-      font-size: 1.15rem;
-      margin-bottom: 8px;
-    }
-
-    .service-card p {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-    }
-
-    /* Why Choose Us */
-    .trust-grid {
-      display: grid;
-      gap: 16px;
-      grid-template-columns: 1fr;
-    }
-
-    @media (min-width: 640px) {
-      .trust-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media (min-width: 960px) {
-      .trust-grid {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
-
-    .trust-item {
-      padding: 20px 22px;
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .trust-check {
-      width: 32px;
-      height: 32px;
-      border-radius: 50%;
-      background: var(--gold-dim);
-      color: var(--gold-bright);
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
-      font-weight: 800;
-    }
-
-    /* Contact / Booking CTA */
-    .cta-box {
-      padding: 40px 24px;
-      text-align: center;
-      background: linear-gradient(145deg, rgba(212, 175, 55, 0.1), rgba(18, 20, 28, 0.9));
-    }
-
+    /* Desktop Floating WhatsApp */
+    .desktop-wa-float { display: none; }
     @media (min-width: 768px) {
-      .cta-box {
-        padding: 56px 48px;
+      .desktop-wa-float {
+        position: fixed; bottom: 24px; right: 24px; z-index: 60;
+        display: inline-flex; align-items: center; gap: 8px;
+        padding: 12px 18px; border-radius: var(--radius-pill);
+        background: var(--whatsapp); color: var(--whatsapp-text);
+        font-weight: 700; font-size: 0.88rem;
+        box-shadow: 0 10px 25px rgba(37, 211, 102, 0.3);
       }
-    }
-
-    .cta-actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 14px;
-      margin-top: 28px;
-    }
-
-    .contact-details {
-      margin-top: 28px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 24px;
-      font-size: 0.92rem;
-      color: var(--text-muted);
-    }
-
-    /* Quick Booking Form */
-    .booking-form {
-      max-width: 680px;
-      margin: 28px auto 0;
-      text-align: left;
-      display: grid;
-      gap: 14px;
-      grid-template-columns: 1fr;
-    }
-
-    @media (min-width: 640px) {
-      .booking-form {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .booking-form .full-width {
-        grid-column: 1 / -1;
-      }
-    }
-
-    .form-group label {
-      display: block;
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--text-muted);
-      margin-bottom: 6px;
-    }
-
-    .form-control {
-      width: 100%;
-      padding: 12px 14px;
-      border-radius: 12px;
-      background: rgba(10, 10, 14, 0.75);
-      border: 1px solid rgba(212, 175, 55, 0.25);
-      color: var(--text-main);
-      font-family: inherit;
-      font-size: 0.92rem;
-      outline: none;
-      transition: border-color 0.2s ease;
-    }
-
-    .form-control:focus {
-      border-color: var(--gold-bright);
-    }
-
-    /* Footer */
-    footer {
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      padding: 32px 0;
-      text-align: center;
-      font-size: 0.88rem;
-      color: var(--text-muted);
     }
 
     /* Mobile Sticky Bar */
     .mobile-bar {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      z-index: 60;
-      background: rgba(10, 10, 14, 0.95);
-      backdrop-filter: blur(12px);
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 60;
+      background: var(--header-bg); backdrop-filter: blur(12px);
       border-top: 1px solid var(--glass-border);
-      padding: 10px 16px;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
+      padding: 10px 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
     }
+    @media (min-width: 768px) { .mobile-bar { display: none; } }
+    .mobile-bar .btn { padding: 10px 12px; min-height: 44px; font-size: 0.88rem; }
 
-    @media (min-width: 768px) {
-      .mobile-bar {
-        display: none;
-      }
-    }
-
-    .mobile-bar .btn {
-      padding: 10px 12px;
-      min-height: 44px;
-      font-size: 0.88rem;
+    footer {
+      border-top: 1px solid var(--glass-border);
+      padding: 28px 0; text-align: center; font-size: 0.85rem; color: var(--text-muted);
     }
   </style>
 </head>
@@ -662,345 +426,363 @@
     <div class="container nav-inner">
       <a href="#" class="brand" aria-label="M.U. Cabs Home">
         <div class="brand-icon">MU</div>
-        <div class="brand-text">
+        <div>
           <span class="brand-name">M.U. <span class="text-gold">Cabs</span></span>
           <span class="brand-sub">Hosur &bull; 24/7 Service</span>
         </div>
       </a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#tariff">Tariff</a>
-        <a href="#services">Services</a>
-        <a href="#why-us">Why Us</a>
-        <a href="#contact">Book Now</a>
+        <a href="#tariff" data-i18n="nav_tariff">Tariff</a>
+        <a href="#vehicles" data-i18n="nav_vehicles">Vehicles</a>
+        <a href="#packages" data-i18n="nav_packages">Packages</a>
+        <a href="#corporate" data-i18n="nav_corporate">Corporate</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
       </nav>
 
-      <a href="tel:+917550391290" class="btn btn-gold nav-cta">
-        Call +91 7550391290
-      </a>
+      <div class="nav-right">
+        <button id="themeToggle" class="pill-btn" type="button" aria-label="Toggle Dark/Light Theme">Theme</button>
+        <button id="langToggle" class="pill-btn" type="button" aria-label="Switch Language">தமிழ் / EN</button>
+        <a href="tel:+917550391290" class="btn btn-gold nav-cta">Call +91 7550391290</a>
+      </div>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
-    <section class="hero">
+    <!-- Hero + 3-Step Booking Widget -->
+    <section class="hero" id="book">
       <div class="container hero-grid">
         <div>
-          <span class="section-badge">24/7 All Over India Service</span>
-          <h1 class="hero-title">
+          <span class="section-badge" data-i18n="hero_badge">24/7 All Over India Service</span>
+          <h1 class="hero-title" data-i18n="hero_title">
             Your Journey, <span class="text-gold">Our Responsibility.</span>
           </h1>
-          <p class="hero-subtitle">
-            Travel smart with M.U. Cabs in Hosur, Tamil Nadu. Clean, well-maintained Sedan and SUV Ertiga cabs for local rides, outstation trips, airport transfers, and tour packages.
+          <p class="hero-subtitle" data-i18n="hero_sub">
+            Travel smart with M.U. Cabs in Hosur, Tamil Nadu. Clean Sedan and SUV Ertiga cabs for one-way, round trip, local hourly, airport transfers, and tour packages.
           </p>
-
           <div class="hero-actions">
-            <a href="https://wa.me/917550391290?text=Hi%2C%20I%27m%20interested%20in%20your%20work%20and%20would%20like%20to%20work%20with%20you" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-              Book on WhatsApp
+            <a href="https://wa.me/917550391290?text=Hi%2C%20I%27d%20like%20to%20book%20a%20cab." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-i18n="btn_wa">
+              WhatsApp +91 7550391290
             </a>
-            <a href="tel:+917550391290" class="btn btn-gold">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+917550391290" class="btn btn-gold" data-i18n="btn_call">
               Call +91 7550391290
             </a>
           </div>
-
           <div class="hero-meta">
             <span>&#10003; 250 km Coverage</span>
             <span>&#10003; Professional Drivers</span>
-            <span>&#10003; Ride with Confidence</span>
+            <span>&#10003; Toll &amp; Permit Extra</span>
           </div>
         </div>
 
-        <!-- Quick Tariff Card -->
-        <aside class="glass-card hero-card" aria-label="Quick Tariff Summary">
-          <h2 style="font-size: 1.35rem; margin-bottom: 6px;">Transparent <span class="text-gold">Tariff</span></h2>
-          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 16px;">Starting rates from Hosur &bull; 500 Driver Bata</p>
+        <!-- 1-6: 3-Step Booking Form -->
+        <div class="glass-card booking-widget" aria-label="Cab Booking Form">
+          <div class="trip-tabs" role="tablist" aria-label="Trip Type">
+            <button type="button" class="trip-tab active" data-trip="One Way">One Way</button>
+            <button type="button" class="trip-tab" data-trip="Round Trip">Round Trip</button>
+            <button type="button" class="trip-tab" data-trip="Local Hourly">Local Hourly</button>
+            <button type="button" class="trip-tab" data-trip="Airport">Airport</button>
+          </div>
 
-          <div class="quick-fare-row">
-            <div>
-              <strong style="display:block;">Sedan (One-Way)</strong>
-              <span style="font-size: 0.82rem; color: var(--text-muted);">Round Trip: ₹14/km</span>
+          <div class="step-indicator">
+            <span id="ind1" class="active">1. Route</span>
+            <span id="ind2">2. Details</span>
+            <span id="ind3">3. Vehicle</span>
+          </div>
+
+          <form id="bookingForm">
+            <!-- Step 1: Route -->
+            <div id="step1" class="form-step active">
+              <div class="form-grid">
+                <div class="form-group full-width">
+                  <label for="pickupLoc">Pickup Location</label>
+                  <input id="pickupLoc" type="text" class="form-control" placeholder="e.g. Hosur Bus Stand" required />
+                  <span id="errPickupLoc" class="field-error">Please enter a pickup location.</span>
+                </div>
+                <div class="form-group full-width">
+                  <label for="dropLoc">Drop Location</label>
+                  <input id="dropLoc" type="text" class="form-control" placeholder="e.g. Bengaluru Airport / Ooty" required />
+                  <span id="errDropLoc" class="field-error">Please enter a drop location.</span>
+                </div>
+                <div class="form-group full-width">
+                  <label for="estKm">Estimated Distance (km)</label>
+                  <input id="estKm" type="number" min="1" value="100" class="form-control" />
+                  <span id="errEstKm" class="field-error">Please enter a valid distance (at least 1 km).</span>
+                </div>
+              </div>
+              <div class="step-actions">
+                <button type="button" class="btn btn-gold" onclick="goStep(2)">Next: Details &rarr;</button>
+              </div>
             </div>
-            <div class="fare-price">₹15<span style="font-size:0.85rem; font-weight:500;">/km</span></div>
-          </div>
 
-          <div class="quick-fare-row">
-            <div>
-              <strong style="display:block;">SUV - Ertiga (One-Way)</strong>
-              <span style="font-size: 0.82rem; color: var(--text-muted);">Round Trip: ₹19/km</span>
+            <!-- Step 2: Details -->
+            <div id="step2" class="form-step">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="pickupDate">Pickup Date</label>
+                  <input id="pickupDate" type="date" class="form-control" required />
+                  <span id="errPickupDate" class="field-error">Please choose today or a future date.</span>
+                </div>
+                <div class="form-group">
+                  <label for="pickupTime">Pickup Time</label>
+                  <input id="pickupTime" type="time" class="form-control" required />
+                  <span id="errPickupTime" class="field-error">Please choose a pickup time.</span>
+                </div>
+                <div class="form-group return-field" style="display:none;">
+                  <label for="returnDate">Return Date</label>
+                  <input id="returnDate" type="date" class="form-control" />
+                  <span id="errReturnDate" class="field-error">Please choose a valid return date.</span>
+                </div>
+                <div class="form-group return-field" style="display:none;">
+                  <label for="returnTime">Return Time</label>
+                  <input id="returnTime" type="time" class="form-control" />
+                  <span id="errReturnTime" class="field-error">Please choose a return time.</span>
+                </div>
+                <div class="form-group full-width">
+                  <label>Seats Required</label>
+                  <div class="seat-pills">
+                    <button type="button" class="seat-pill active" data-seats="4">4 Seats</button>
+                    <button type="button" class="seat-pill" data-seats="5">5 Seats</button>
+                    <button type="button" class="seat-pill" data-seats="7">7 Seats</button>
+                  </div>
+                </div>
+              </div>
+              <div class="step-actions">
+                <button type="button" class="btn btn-outline" onclick="goStep(1)">&larr; Back</button>
+                <button type="button" class="btn btn-gold" onclick="goStep(3)">Next: Vehicle &rarr;</button>
+              </div>
             </div>
-            <div class="fare-price">₹20<span style="font-size:0.85rem; font-weight:500;">/km</span></div>
-          </div>
 
-          <div style="margin-top: 18px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.08); font-size: 0.82rem; color: var(--text-muted);">
-            250 km Coverage &bull; Toll &amp; Permit Separate Extra
-          </div>
-        </aside>
+            <!-- Step 3: Vehicle & Estimate -->
+            <div id="step3" class="form-step">
+              <div class="form-grid">
+                <div class="form-group full-width">
+                  <label for="vehicleSelect">Select Vehicle</label>
+                  <select id="vehicleSelect" class="form-control">
+                    <option value="sedan">Sedan (₹15/km | ₹14/km Round)</option>
+                    <option value="ertiga">SUV Ertiga (₹20/km | ₹19/km Round)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="fare-box">
+                <div>
+                  <div style="font-size:0.78rem; color:var(--text-muted);">Estimated Fare (incl. ₹500 Driver Bata)</div>
+                  <div id="fareEstimate" style="font-family:'Syne',sans-serif; font-size:1.5rem; font-weight:800; color:var(--gold-bright);">₹2,000</div>
+                  <div style="font-size:0.74rem; color:var(--text-muted);">250 km coverage &bull; Toll &amp; permit extra</div>
+                </div>
+              </div>
+
+              <label style="display:flex; align-items:flex-start; gap:8px; margin-top:12px; font-size:0.8rem; color:var(--text-muted); cursor:pointer;">
+                <input id="consentCheck" type="checkbox" required style="margin-top:3px;" />
+                <span>I agree to the <a href="#legal" style="text-decoration:underline; color:var(--gold-bright);">Privacy Policy &amp; Terms</a> and consent to be contacted via WhatsApp/Call.</span>
+              </label>
+
+              <div class="step-actions">
+                <button type="button" class="btn btn-outline" onclick="goStep(2)">&larr; Back</button>
+                <button type="submit" class="btn btn-whatsapp">Send to WhatsApp</button>
+              </div>
+            </div>
+          </form>
+        </div>
       </div>
     </section>
 
-    <!-- Fleet & Tariff Section -->
+    <!-- 8. Full Tariff Cards -->
     <section id="tariff">
       <div class="container">
         <div class="section-header">
           <span class="section-badge">Fleet &amp; Pricing</span>
-          <h2 class="section-title">Simple, Honest <span class="text-gold">Cab Rates</span></h2>
-          <p class="section-desc">Choose between our comfortable Sedan or spacious SUV Ertiga. No hidden surprises.</p>
+          <h2 class="section-title" data-i18n="tariff_title">Full <span class="text-gold">Tariff Cards</span></h2>
+          <p class="section-desc">250 km Coverage &bull; Driver Bata ₹500 &bull; Toll &amp; Permit Separate Extra</p>
         </div>
 
-        <div class="tariff-grid">
-          <!-- Sedan -->
-          <article class="glass-card tariff-card">
-            <div>
-              <div class="tariff-header">
-                <div>
-                  <h3 class="tariff-name">SEDAN</h3>
-                  <p style="font-size: 0.88rem; color: var(--text-muted);">Ideal for solo &amp; family rides</p>
-                </div>
-                <span class="tariff-tag">AC Comfort</span>
-              </div>
-
-              <div class="rate-box">
-                <div>
-                  <span class="rate-label">One-Way</span>
-                  <span class="rate-sub">500 Driver Bata</span>
-                </div>
-                <div class="rate-value">₹15 <span style="font-size:0.9rem; font-weight:500;">/km</span></div>
-              </div>
-
-              <div class="rate-box">
-                <div>
-                  <span class="rate-label">Round Trip</span>
-                  <span class="rate-sub">500 Driver Bata</span>
-                </div>
-                <div class="rate-value">₹14 <span style="font-size:0.9rem; font-weight:500;">/km</span></div>
-              </div>
+        <div class="grid-2">
+          <article class="glass-card card-pad">
+            <div class="tariff-header">
+              <div><h3 class="tariff-name">SEDAN</h3><p style="font-size:0.85rem; color:var(--text-muted);">4–5 Seats &bull; AC Comfort</p></div>
+              <span class="tariff-tag">One-Way &amp; Round</span>
             </div>
-
-            <a href="https://wa.me/917550391290?text=Hi%2C%20I%27m%20interested%20in%20your%20work%20and%20would%20like%20to%20work%20with%20you" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="margin-top: 18px; width: 100%;">
-              Book Sedan on WhatsApp
-            </a>
+            <div class="rate-box">
+              <div><span class="rate-label">One Way</span><span class="rate-sub">₹500 Driver Bata</span></div>
+              <div class="rate-value">₹15/km</div>
+            </div>
+            <div class="rate-box">
+              <div><span class="rate-label">Round Trip</span><span class="rate-sub">₹500 Driver Bata</span></div>
+              <div class="rate-value">₹14/km</div>
+            </div>
           </article>
 
-          <!-- SUV Ertiga -->
-          <article class="glass-card tariff-card">
-            <div>
-              <div class="tariff-header">
-                <div>
-                  <h3 class="tariff-name">SUV - ERTIGA</h3>
-                  <p style="font-size: 0.88rem; color: var(--text-muted);">Spacious 6/7-seater for groups</p>
-                </div>
-                <span class="tariff-tag">Family &amp; Group</span>
-              </div>
-
-              <div class="rate-box">
-                <div>
-                  <span class="rate-label">One-Way</span>
-                  <span class="rate-sub">500 Driver Bata</span>
-                </div>
-                <div class="rate-value">₹20 <span style="font-size:0.9rem; font-weight:500;">/km</span></div>
-              </div>
-
-              <div class="rate-box">
-                <div>
-                  <span class="rate-label">Round Trip</span>
-                  <span class="rate-sub">500 Driver Bata</span>
-                </div>
-                <div class="rate-value">₹19 <span style="font-size:0.9rem; font-weight:500;">/km</span></div>
-              </div>
+          <article class="glass-card card-pad">
+            <div class="tariff-header">
+              <div><h3 class="tariff-name">SUV - ERTIGA</h3><p style="font-size:0.85rem; color:var(--text-muted);">7 Seats &bull; Family &amp; Group</p></div>
+              <span class="tariff-tag">Spacious AC</span>
             </div>
-
-            <a href="https://wa.me/917550391290?text=Hi%2C%20I%27m%20interested%20in%20your%20work%20and%20would%20like%20to%20work%20with%20you" target="_blank" rel="noopener noreferrer" class="btn btn-gold" style="margin-top: 18px; width: 100%;">
-              Book SUV Ertiga on WhatsApp
-            </a>
+            <div class="rate-box">
+              <div><span class="rate-label">One Way</span><span class="rate-sub">₹500 Driver Bata</span></div>
+              <div class="rate-value">₹20/km</div>
+            </div>
+            <div class="rate-box">
+              <div><span class="rate-label">Round Trip</span><span class="rate-sub">₹500 Driver Bata</span></div>
+              <div class="rate-value">₹19/km</div>
+            </div>
           </article>
-        </div>
-
-        <div class="tariff-note">
-          250 km Coverage &nbsp;|&nbsp; Toll &amp; Permit Separate Extra
         </div>
       </div>
     </section>
 
-    <!-- Services Section -->
-    <section id="services">
+    <!-- 9. Vehicle Gallery -->
+    <section id="vehicles">
       <div class="container">
         <div class="section-header">
-          <span class="section-badge">Our Services</span>
-          <h2 class="section-title">Every Trip, <span class="text-gold">Covered 24/7</span></h2>
-          <p class="section-desc">Reliable cab services across Hosur, Tamil Nadu, and all over India.</p>
+          <span class="section-badge">Our Fleet</span>
+          <h2 class="section-title">Vehicle <span class="text-gold">Gallery</span></h2>
         </div>
-
-        <div class="services-grid">
-          <article class="glass-card service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
-            </div>
-            <h3>Sedan / SUV</h3>
-            <p>Clean, well-maintained Sedan and SUV Ertiga vehicles ready for comfortable rides.</p>
+        <div class="grid-2">
+          <article class="glass-card card-pad">
+            <h3 class="tariff-name">Sedan</h3>
+            <ul class="spec-list">
+              <li><strong>Seats:</strong> 4 Passengers + 1 Driver</li>
+              <li><strong>Luggage:</strong> 2–3 Medium Bags</li>
+              <li><strong>AC:</strong> Full AC</li>
+            </ul>
           </article>
-
-          <article class="glass-card service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg>
-            </div>
-            <h3>Local &amp; Outstation Trips</h3>
-            <p>Flexible one-way and round-trip bookings from Hosur to anywhere in India.</p>
-          </article>
-
-          <article class="glass-card service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
-            </div>
-            <h3>Airport Pick-up &amp; Drop</h3>
-            <p>On-time airport transfers so you never miss a flight or wait after landing.</p>
-          </article>
-
-          <article class="glass-card service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-            </div>
-            <h3>Tour Package</h3>
-            <p>Custom family and group tour packages with experienced, courteous drivers.</p>
+          <article class="glass-card card-pad">
+            <h3 class="tariff-name">SUV - Ertiga</h3>
+            <ul class="spec-list">
+              <li><strong>Seats:</strong> 6–7 Passengers + 1 Driver</li>
+              <li><strong>Luggage:</strong> 4–5 Medium Bags</li>
+              <li><strong>AC:</strong> Dual-Zone AC</li>
+            </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Why Choose Us -->
-    <section id="why-us">
+    <!-- 10. Airport Drop & 11. Tour/Temple Packages -->
+    <section id="packages">
+      <div class="container">
+        <div class="grid-2">
+          <article class="glass-card card-pad">
+            <span class="section-badge">Airport Transfers</span>
+            <h2 style="font-size:1.55rem; margin-bottom:10px;">Airport <span class="text-gold">Pick-up &amp; Drop</span></h2>
+            <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:14px;">
+              24/7 punctual airport transfers from Hosur to Bengaluru (BLR) and Chennai (MAA) airports.
+            </p>
+            <a href="https://wa.me/917550391290?text=Hi%2C%20I%27d%20like%20to%20book%20a%20cab." target="_blank" rel="noopener noreferrer" class="btn btn-gold">Book Airport Cab</a>
+          </article>
+
+          <article class="glass-card card-pad">
+            <span class="section-badge">Tour &amp; Temple Packages</span>
+            <h2 style="font-size:1.55rem; margin-bottom:10px;">Custom <span class="text-gold">Tour Packages</span></h2>
+            <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:14px;">
+              Family &amp; temple tour packages across Tamil Nadu, Karnataka, and Kerala.
+            </p>
+            <a href="https://wa.me/917550391290?text=Hi%2C%20I%27d%20like%20to%20book%20a%20cab." target="_blank" rel="noopener noreferrer" class="btn btn-outline">Enquire Package</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Popular Places -->
+    <section id="places">
       <div class="container">
         <div class="section-header">
-          <span class="section-badge">Ride With Confidence</span>
-          <h2 class="section-title">Why Travel With <span class="text-gold">M.U. Cabs</span></h2>
+          <span class="section-badge">Destinations</span>
+          <h2 class="section-title">Popular <span class="text-gold">Places</span></h2>
         </div>
-
-        <div class="trust-grid">
-          <div class="glass-card trust-item">
-            <span class="trust-check">&#10003;</span>
-            <div>
-              <strong>Professional Drivers</strong>
-              <p style="font-size: 0.85rem; color: var(--text-muted);">Experienced, polite, and route-savvy</p>
-            </div>
-          </div>
-
-          <div class="glass-card trust-item">
-            <span class="trust-check">&#10003;</span>
-            <div>
-              <strong>Clean &amp; Well-Maintained Cars</strong>
-              <p style="font-size: 0.85rem; color: var(--text-muted);">Sanitized, AC-checked fleet</p>
-            </div>
-          </div>
-
-          <div class="glass-card trust-item">
-            <span class="trust-check">&#10003;</span>
-            <div>
-              <strong>On-Time Service</strong>
-              <p style="font-size: 0.85rem; color: var(--text-muted);">Punctual pickups 24/7</p>
-            </div>
-          </div>
-
-          <div class="glass-card trust-item">
-            <span class="trust-check">&#10003;</span>
-            <div>
-              <strong>Affordable Rates</strong>
-              <p style="font-size: 0.85rem; color: var(--text-muted);">Clear per-km pricing</p>
-            </div>
-          </div>
-
-          <div class="glass-card trust-item">
-            <span class="trust-check">&#10003;</span>
-            <div>
-              <strong>Safe &amp; Secure Journey</strong>
-              <p style="font-size: 0.85rem; color: var(--text-muted);">Your journey, our responsibility</p>
-            </div>
-          </div>
-
-          <div class="glass-card trust-item">
-            <span class="trust-check">&#10003;</span>
-            <div>
-              <strong>24/7 All Over India</strong>
-              <p style="font-size: 0.85rem; color: var(--text-muted);">Ready whenever you need a ride</p>
-            </div>
-          </div>
+        <div class="grid-3">
+          <article class="glass-card card-pad">
+            <h3 style="font-size:1.15rem; margin-bottom:12px;">Ooty</h3>
+            <button type="button" class="btn btn-outline place-btn" data-place="Ooty" style="width:100%;">Book to Ooty</button>
+          </article>
+          <article class="glass-card card-pad">
+            <h3 style="font-size:1.15rem; margin-bottom:12px;">Kodaikanal</h3>
+            <button type="button" class="btn btn-outline place-btn" data-place="Kodaikanal" style="width:100%;">Book to Kodaikanal</button>
+          </article>
+          <article class="glass-card card-pad">
+            <h3 style="font-size:1.15rem; margin-bottom:12px;">Coorg</h3>
+            <button type="button" class="btn btn-outline place-btn" data-place="Coorg" style="width:100%;">Book to Coorg</button>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Contact / Booking Section -->
+    <!-- 13. Corporate & 17. Driver / Attach Vehicle -->
+    <section id="corporate">
+      <div class="container">
+        <div class="grid-2">
+          <article class="glass-card card-pad">
+            <span class="section-badge">Business Travel</span>
+            <h2 style="font-size:1.5rem; margin-bottom:10px;">Corporate <span class="text-gold">Booking Enquiry</span></h2>
+            <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:14px;">
+              Monthly or on-demand cab requirements for companies in Hosur &amp; SIPCOT.
+            </p>
+            <a href="https://wa.me/917550391290?text=Hi%2C%20I%27d%20like%20to%20book%20a%20cab.%20(Corporate%20Booking%20Enquiry)" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Corporate Enquiry</a>
+          </article>
+
+          <article class="glass-card card-pad">
+            <span class="section-badge">Partner With Us</span>
+            <h2 style="font-size:1.5rem; margin-bottom:10px;">Attach Your <span class="text-gold">Vehicle / Driver</span></h2>
+            <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:14px;">
+              Own a well-maintained Sedan or Ertiga? Attach your vehicle with M.U. Cabs.
+            </p>
+            <a href="https://wa.me/917550391290?text=Hi%2C%20I%27d%20like%20to%20attach%20my%20vehicle%20with%20M.U.%20Cabs." target="_blank" rel="noopener noreferrer" class="btn btn-outline">Driver / Vehicle Enquiry</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. About Us & 15. Real Customer Reviews -->
+    <section id="about">
+      <div class="container">
+        <div class="glass-card card-pad">
+          <span class="section-badge">About Us</span>
+          <h2 style="font-size:1.6rem; margin-bottom:10px;">About <span class="text-gold">M.U. Cabs</span></h2>
+          <p style="font-size:0.94rem; color:var(--text-muted);">
+            Based in Hosur, Tamil Nadu, M.U. Cabs provides 24/7 All Over India taxi services. We focus on punctual pickups, clean AC vehicles, professional drivers, and transparent per-km pricing.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 16. FAQ & 20. Privacy / Terms -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">FAQ &amp; Policies</span>
+          <h2 class="section-title">Questions &amp; <span class="text-gold">Terms</span></h2>
+        </div>
+        <div class="faq-list" id="legal">
+          <details class="faq-item">
+            <summary>What are the Sedan and SUV Ertiga rates?</summary>
+            <p>Sedan is ₹15/km (One-Way) and ₹14/km (Round Trip). SUV - Ertiga is ₹20/km (One-Way) and ₹19/km (Round Trip). Driver Bata is ₹500. 250 km coverage.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Are tolls and state permits included?</summary>
+            <p>No. Toll and state permit charges are separate extra.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Privacy Policy &amp; Terms</summary>
+            <p>Your booking details (pickup, drop, date, time) are used only to coordinate your cab ride via WhatsApp or phone. We do not sell or share your personal details with third parties.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 18. Google Map & Contact Details -->
     <section id="contact">
       <div class="container">
-        <div class="glass-card cta-box">
-          <span class="section-badge">Book Your Ride</span>
-          <h2 class="section-title">Ready to Travel? <span class="text-gold">Book Now</span></h2>
-          <p class="section-desc" style="margin: 0 auto; max-width: 520px;">
-            Call or message us on WhatsApp for instant cab availability, outstation quotes, and airport pickups from Hosur.
-          </p>
-
-          <form id="bookingForm" class="booking-form" aria-label="Quick Cab Booking Enquiry">
-            <div class="form-group">
-              <label for="tripType">Trip Type</label>
-              <select id="tripType" class="form-control" required>
-                <option value="Outstation (One-Way)">Outstation (One-Way)</option>
-                <option value="Outstation (Round Trip)">Outstation (Round Trip)</option>
-                <option value="Airport Pick-up & Drop">Airport Pick-up &amp; Drop</option>
-                <option value="Local Trip">Local Trip</option>
-                <option value="Tour Package">Tour Package</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="vehicleType">Vehicle</label>
-              <select id="vehicleType" class="form-control" required>
-                <option value="Sedan (₹15/km One-Way | ₹14/km Round Trip)">Sedan (₹15/km One-Way | ₹14/km Round Trip)</option>
-                <option value="SUV - Ertiga (₹20/km One-Way | ₹19/km Round Trip)">SUV - Ertiga (₹20/km One-Way | ₹19/km Round Trip)</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="pickupLoc">Pickup Location</label>
-              <input id="pickupLoc" type="text" class="form-control" placeholder="e.g. Hosur Bus Stand" required />
-            </div>
-
-            <div class="form-group">
-              <label for="dropLoc">Drop Location</label>
-              <input id="dropLoc" type="text" class="form-control" placeholder="e.g. Bengaluru Airport" required />
-            </div>
-
-            <div class="form-group">
-              <label for="pickupDate">Pickup Date</label>
-              <input id="pickupDate" type="date" class="form-control" required />
-            </div>
-
-            <div class="form-group">
-              <label for="pickupTime">Pickup Time</label>
-              <input id="pickupTime" type="time" class="form-control" required />
-            </div>
-
-            <div class="form-group full-width">
-              <button type="submit" class="btn btn-whatsapp" style="width: 100%;">
-                Send Booking Enquiry on WhatsApp
-              </button>
-            </div>
-          </form>
-
-          <div class="cta-actions">
-            <a href="https://wa.me/917550391290?text=Hi%2C%20I%27m%20interested%20in%20your%20work%20and%20would%20like%20to%20work%20with%20you" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-              Quick WhatsApp Chat
-            </a>
-            <a href="tel:+917550391290" class="btn btn-gold">
-              Call +91 7550391290
-            </a>
-            <a href="mailto:[TO FILL]?subject=Cab%20Enquiry%20-%20M.U.%20Cabs&amp;body=Hi%2C%20I%27m%20interested%20in%20your%20work%20and%20would%20like%20to%20work%20with%20you" class="btn btn-outline">
-              Email Us
-            </a>
+        <div class="glass-card card-pad">
+          <div class="section-header" style="margin-bottom:20px;">
+            <span class="section-badge">Location</span>
+            <h2 class="section-title">Find Us in <span class="text-gold">Hosur</span></h2>
           </div>
-
-          <div class="contact-details">
+          <iframe class="map-frame" title="M.U. Cabs Hosur Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Hosur,Tamil+Nadu&output=embed"></iframe>
+          <div style="margin-top:16px; display:flex; flex-wrap:wrap; justify-content:center; gap:20px; font-size:0.9rem; color:var(--text-muted);">
             <span><strong>Location:</strong> Hosur, Tamil Nadu</span>
             <span><strong>Phone / WhatsApp:</strong> +91 7550391290</span>
-            <span><strong>Email:</strong> [TO FILL]</span>
           </div>
         </div>
       </div>
@@ -1013,34 +795,219 @@
     </div>
   </footer>
 
-  <!-- Mobile Sticky Action Bar -->
+  <!-- Desktop Floating WhatsApp -->
+  <a href="https://wa.me/917550391290?text=Hi%2C%20I%27d%20like%20to%20book%20a%20cab." target="_blank" rel="noopener noreferrer" class="desktop-wa-float">
+    WhatsApp Us
+  </a>
+
+  <!-- 7. Mobile Sticky Call & Book Now -->
   <div class="mobile-bar" role="region" aria-label="Quick Contact">
     <a href="tel:+917550391290" class="btn btn-gold">Call Now</a>
-    <a href="https://wa.me/917550391290?text=Hi%2C%20I%27m%20interested%20in%20your%20work%20and%20would%20like%20to%20work%20with%20you" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">WhatsApp</a>
+    <a href="#book" class="btn btn-whatsapp">Book Now</a>
   </div>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
 
+    // Theme Toggle
+    const themeToggle = document.getElementById('themeToggle');
+    function updateThemeLabel() {
+      const t = document.documentElement.getAttribute('data-theme');
+      themeToggle.textContent = t === 'dark' ? '☀️ Light' : '🌙 Dark';
+    }
+    updateThemeLabel();
+    themeToggle.addEventListener('click', function () {
+      const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('mu_theme', next);
+      updateThemeLabel();
+    });
+
+    // Trip Tabs & Return Date visibility
+    let selectedTrip = 'One Way';
+    document.querySelectorAll('.trip-tab').forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        document.querySelectorAll('.trip-tab').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        selectedTrip = tab.getAttribute('data-trip');
+        const showReturn = selectedTrip === 'Round Trip';
+        document.querySelectorAll('.return-field').forEach(el => {
+          el.style.display = showReturn ? 'block' : 'none';
+        });
+        updateFare();
+      });
+    });
+
+    // Block past dates
+    const todayStr = new Date().toISOString().split('T')[0];
+    const pickupDateEl = document.getElementById('pickupDate');
+    const returnDateEl = document.getElementById('returnDate');
+    pickupDateEl.setAttribute('min', todayStr);
+    returnDateEl.setAttribute('min', todayStr);
+    pickupDateEl.addEventListener('change', function () {
+      if (pickupDateEl.value) returnDateEl.setAttribute('min', pickupDateEl.value);
+    });
+
+    // Seat Pills (Fix 1: 7 seats -> Ertiga only, Sedan disabled)
+    let selectedSeats = '4';
+    const vehicleSelect = document.getElementById('vehicleSelect');
+    const sedanOpt = vehicleSelect.querySelector('option[value="sedan"]');
+    document.querySelectorAll('.seat-pill').forEach(function (pill) {
+      pill.addEventListener('click', function () {
+        document.querySelectorAll('.seat-pill').forEach(p => p.classList.remove('active'));
+        pill.classList.add('active');
+        selectedSeats = pill.getAttribute('data-seats');
+        if (selectedSeats === '7') {
+          vehicleSelect.value = 'ertiga';
+          sedanOpt.disabled = true;
+        } else {
+          sedanOpt.disabled = false;
+        }
+        updateFare();
+      });
+    });
+
+    // Step Validation Helpers (Fix 2)
+    function setErr(id, show) {
+      const el = document.getElementById(id);
+      if (el) el.classList.toggle('visible', show);
+    }
+
+    function validateStep1() {
+      const p = document.getElementById('pickupLoc').value.trim();
+      const d = document.getElementById('dropLoc').value.trim();
+      const km = parseFloat(document.getElementById('estKm').value);
+      setErr('errPickupLoc', !p);
+      setErr('errDropLoc', !d);
+      setErr('errEstKm', isNaN(km) || km < 1);
+      return Boolean(p && d && !isNaN(km) && km >= 1);
+    }
+
+    function validateStep2() {
+      const pd = pickupDateEl.value;
+      const pt = document.getElementById('pickupTime').value;
+      const pdBad = !pd || pd < todayStr;
+      setErr('errPickupDate', pdBad);
+      setErr('errPickupTime', !pt);
+      let ok = !pdBad && Boolean(pt);
+      if (selectedTrip === 'Round Trip') {
+        const rd = returnDateEl.value;
+        const rt = document.getElementById('returnTime').value;
+        const rdBad = !rd || rd < (pd || todayStr);
+        setErr('errReturnDate', rdBad);
+        setErr('errReturnTime', !rt);
+        ok = ok && !rdBad && Boolean(rt);
+      }
+      return ok;
+    }
+
+    // 3-Step Form Navigation
+    let currentStep = 1;
+    window.goStep = function (n) {
+      if (n > currentStep) {
+        if (currentStep === 1 && !validateStep1()) return;
+        if (currentStep === 2 && !validateStep2()) return;
+      }
+      currentStep = n;
+      [1, 2, 3].forEach(i => {
+        document.getElementById('step' + i).classList.toggle('active', i === n);
+        document.getElementById('ind' + i).classList.toggle('active', i === n);
+      });
+    };
+
+    // Fare Estimate (Fix 3: Local Hourly & Airport show confirmation message)
+    const estKm = document.getElementById('estKm');
+    const fareEstimate = document.getElementById('fareEstimate');
+    function updateFare() {
+      if (selectedTrip === 'Local Hourly' || selectedTrip === 'Airport') {
+        fareEstimate.textContent = 'Fare will be confirmed on WhatsApp';
+        fareEstimate.style.fontSize = '1.05rem';
+        return;
+      }
+      fareEstimate.style.fontSize = '1.5rem';
+      const km = Math.max(1, parseFloat(estKm.value) || 0);
+      const v = vehicleSelect.value;
+      const isRound = selectedTrip === 'Round Trip';
+      const rate = v === 'sedan' ? (isRound ? 14 : 15) : (isRound ? 19 : 20);
+      const total = Math.round(km * rate + 500);
+      fareEstimate.textContent = '₹' + total.toLocaleString('en-IN');
+    }
+    estKm.addEventListener('input', updateFare);
+    vehicleSelect.addEventListener('change', updateFare);
+    updateFare();
+
+    // Popular Places quick-fill
+    document.querySelectorAll('.place-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.getElementById('pickupLoc').value = 'Hosur';
+        document.getElementById('dropLoc').value = btn.getAttribute('data-place');
+        currentStep = 1;
+        window.goStep(1);
+        document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // Booking Form Submit -> WhatsApp
     document.getElementById('bookingForm').addEventListener('submit', function (e) {
       e.preventDefault();
-      const trip = document.getElementById('tripType').value;
-      const vehicle = document.getElementById('vehicleType').value;
       const pickup = document.getElementById('pickupLoc').value.trim();
       const drop = document.getElementById('dropLoc').value.trim();
-      const date = document.getElementById('pickupDate').value;
-      const time = document.getElementById('pickupTime').value;
+      const km = estKm.value;
+      const pDate = pickupDateEl.value;
+      const pTime = document.getElementById('pickupTime').value;
+      const rDate = returnDateEl.value;
+      const rTime = document.getElementById('returnTime').value;
+      const vehicle = vehicleSelect.options[vehicleSelect.selectedIndex].text;
 
-      const msg =
-        "Hi, I'm interested in your work and would like to work with you\n\n" +
-        "*M.U. Cabs Booking Enquiry*\n" +
-        "Trip: " + trip + "\n" +
-        "Vehicle: " + vehicle + "\n" +
+      let msg =
+        "Hi, I'd like to book a cab.\n\n" +
+        "*M.U. Cabs Booking*\n" +
+        "Trip: " + selectedTrip + "\n" +
         "Pickup: " + pickup + "\n" +
         "Drop: " + drop + "\n" +
-        "Date: " + date + " at " + time;
+        "Distance: " + km + " km\n" +
+        "Pickup: " + pDate + " " + pTime + "\n";
+      if (selectedTrip === 'Round Trip' && rDate) {
+        msg += "Return: " + rDate + " " + rTime + "\n";
+      }
+      msg += "Seats: " + selectedSeats + "\nVehicle: " + vehicle + "\nEstimate: " + fareEstimate.textContent + " (Toll & permit extra)";
 
       window.open("https://wa.me/917550391290?text=" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
+    });
+
+    // Tamil / English Switch (Fix 8: textContent for plain strings)
+    const htmlKeys = new Set(['hero_title', 'tariff_title']);
+    const translations = {
+      en: {
+        nav_tariff: "Tariff", nav_vehicles: "Vehicles", nav_packages: "Packages",
+        nav_corporate: "Corporate", nav_faq: "FAQ", nav_contact: "Contact",
+        hero_badge: "24/7 All Over India Service",
+        hero_title: 'Your Journey, <span class="text-gold">Our Responsibility.</span>',
+        hero_sub: "Travel smart with M.U. Cabs in Hosur, Tamil Nadu. Clean Sedan and SUV Ertiga cabs for one-way, round trip, local hourly, airport transfers, and tour packages.",
+        btn_wa: "WhatsApp +91 7550391290", btn_call: "Call +91 7550391290",
+        tariff_title: 'Full <span class="text-gold">Tariff Cards</span>'
+      },
+      ta: {
+        nav_tariff: "கட்டணம்", nav_vehicles: "வாகனங்கள்", nav_packages: "சுற்றுலா",
+        nav_corporate: "கார்ப்பரேட்", nav_faq: "கேள்விகள்", nav_contact: "தொடர்பு",
+        hero_badge: "24/7 இந்தியா முழுவதும் சேவை",
+        hero_title: 'உங்கள் பயணம், <span class="text-gold">எங்கள் பொறுப்பு.</span>',
+        hero_sub: "ஓசூரில் உள்ள M.U. Cabs உடன் பாதுகாப்பான பயணம். உள்ளூர், வெளியூர், விமான நிலையம் மற்றும் சுற்றுலா பயணங்களுக்கு செடான் மற்றும் எர்டிகா கார்கள்.",
+        btn_wa: "வாட்ஸ்அப் +91 7550391290", btn_call: "அழைக்க +91 7550391290",
+        tariff_title: 'முழு <span class="text-gold">கட்டண பட்டியல்</span>'
+      }
+    };
+    let lang = 'en';
+    document.getElementById('langToggle').addEventListener('click', function () {
+      lang = lang === 'en' ? 'ta' : 'en';
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (translations[lang][k]) {
+          if (htmlKeys.has(k)) el.innerHTML = translations[lang][k];
+          else el.textContent = translations[lang][k];
+        }
+      });
     });
   </script>
 </body>

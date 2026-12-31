@@ -4,19 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>M.U. Cabs | 24/7 Outstation, Local &amp; Airport Taxi in Hosur</title>
-  <meta name="description" content="M.U. Cabs — 24/7 All Over India taxi service based in Hosur, Tamil Nadu. Sedan &amp; SUV Ertiga for one-way, round trip, local hourly, airport transfers, and tour packages. Call or WhatsApp +91 7550391290." />
+  <meta name="description" content="M.U. Cabs — 24/7 All Over India taxi service based in Hosur, Tamil Nadu. Sedan &amp; SUV Ertiga for one-way, round trip, local hourly, airport transfers, and tour packages. Call or WhatsApp +91 63797 09185." />
   <meta name="keywords" content="M.U. Cabs, Hosur taxi, outstation cabs Hosur, airport drop Hosur, Sedan Ertiga cab Hosur, Ooty Kodaikanal Coorg cab" />
   <meta name="theme-color" content="#0A0A0E" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23D4AF37'/><text x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='44' fill='%230A0A0E'>MU</text></svg>" />
 
   <!-- Open Graph / Social Preview -->
   <meta property="og:title" content="M.U. Cabs | Your Journey, Our Responsibility" />
-  <meta property="og:description" content="24/7 All Over India Cab Service from Hosur. Sedan from ₹14/km &amp; SUV Ertiga from ₹19/km. Book now on +91 7550391290." />
+  <meta property="og:description" content="24/7 All Over India Cab Service from Hosur. Sedan from ₹14/km &amp; SUV Ertiga from ₹19/km. Book now on +91 63797 09185." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://srikumarm8248-droid.github.io/jojo-digital/mu-cabs/" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="M.U. Cabs | 24/7 Taxi Service in Hosur" />
-  <meta name="twitter:description" content="Sedan &amp; SUV Ertiga cabs for local, outstation, airport &amp; tour packages. Call +91 7550391290." />
+  <meta name="twitter:description" content="Sedan &amp; SUV Ertiga cabs for local, outstation, airport &amp; tour packages. Call +91 63797 09185." />
 
   <!-- LocalBusiness / TaxiService Schema -->
   <script type="application/ld+json">
@@ -326,7 +326,19 @@
       font-weight: 700;
       cursor: pointer;
     }
-    .seat-pill.active { background: var(--gold-dim); border-color: var(--gold); color: var(--gold-bright); }
+    .seat-pill.active, .gender-pill.active, .vehicle-pill.active {
+      background: var(--gold-dim); border-color: var(--gold); color: var(--gold-bright);
+    }
+    .vehicle-pills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .vehicle-pill {
+      padding: 12px 10px; border-radius: 12px; border: 1px solid var(--glass-border);
+      background: transparent; color: var(--text-main); cursor: pointer; text-align: left;
+      transition: all 0.2s ease;
+    }
+    .vehicle-pill strong { display: block; font-size: 0.95rem; margin-bottom: 2px; }
+    .vehicle-pill span { display: block; font-size: 0.76rem; color: var(--text-muted); }
+    .vehicle-pill:disabled { opacity: 0.4; cursor: not-allowed; }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; transform: none !important; filter: none !important; }
 
     .step-actions { display: flex; gap: 10px; margin-top: 16px; }
     .step-actions .btn { flex: 1; }
@@ -444,7 +456,7 @@
       <div class="nav-right">
         <button id="themeToggle" class="pill-btn" type="button" aria-label="Toggle Dark/Light Theme">Theme</button>
         <button id="langToggle" class="pill-btn" type="button" aria-label="Switch Language">தமிழ் / EN</button>
-        <a href="tel:+917550391290" class="btn btn-gold nav-cta">Call +91 7550391290</a>
+        <a href="tel:+916379709185" class="btn btn-gold nav-cta">Call +91 63797 09185</a>
       </div>
     </div>
   </header>
@@ -462,11 +474,11 @@
             Travel smart with M.U. Cabs in Hosur, Tamil Nadu. Clean Sedan and SUV Ertiga cabs for one-way, round trip, local hourly, airport transfers, and tour packages.
           </p>
           <div class="hero-actions">
-            <a href="https://wa.me/917550391290?text=Hi%2C%20I%27d%20like%20to%20book%20a%20cab." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-i18n="btn_wa">
-              WhatsApp +91 7550391290
+            <a href="https://wa.me/916379709185?text=Hi%2C%20I%27d%20like%20to%20book%20a%20cab." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-i18n="btn_wa">
+              WhatsApp +91 63797 09185
             </a>
-            <a href="tel:+917550391290" class="btn btn-gold" data-i18n="btn_call">
-              Call +91 7550391290
+            <a href="tel:+916379709185" class="btn btn-gold" data-i18n="btn_call">
+              Call +91 63797 09185
             </a>
           </div>
           <div class="hero-meta">
@@ -496,6 +508,19 @@
             <div id="step1" class="form-step active">
               <div class="form-grid">
                 <div class="form-group full-width">
+                  <label for="custName">Name</label>
+                  <input id="custName" type="text" class="form-control" placeholder="Your full name" required />
+                  <span id="errCustName" class="field-error">Please enter your name.</span>
+                </div>
+                <div class="form-group full-width">
+                  <label>Gender</label>
+                  <div class="seat-pills">
+                    <button type="button" class="seat-pill gender-pill" data-gender="Male">Male</button>
+                    <button type="button" class="seat-pill gender-pill" data-gender="Female">Female</button>
+                  </div>
+                  <span id="errGender" class="field-error">Please select Male or Female.</span>
+                </div>
+                <div class="form-group full-width">
                   <label for="pickupLoc">Pickup Location</label>
                   <input id="pickupLoc" type="text" class="form-control" placeholder="e.g. Hosur Bus Stand" required />
                   <span id="errPickupLoc" class="field-error">Please enter a pickup location.</span>
@@ -504,11 +529,6 @@
                   <label for="dropLoc">Drop Location</label>
                   <input id="dropLoc" type="text" class="form-control" placeholder="e.g. Bengaluru Airport / Ooty" required />
                   <span id="errDropLoc" class="field-error">Please enter a drop location.</span>
-                </div>
-                <div class="form-group full-width">
-                  <label for="estKm">Estimated Distance (km)</label>
-                  <input id="estKm" type="number" min="1" value="100" class="form-control" />
-                  <span id="errEstKm" class="field-error">Please enter a valid distance (at least 1 km).</span>
                 </div>
               </div>
               <div class="step-actions">
@@ -554,34 +574,37 @@
               </div>
             </div>
 
-            <!-- Step 3: Vehicle & Estimate -->
+            <!-- Step 3: Vehicle & Rate -->
             <div id="step3" class="form-step">
-              <div class="form-grid">
-                <div class="form-group full-width">
-                  <label for="vehicleSelect">Select Vehicle</label>
-                  <select id="vehicleSelect" class="form-control">
-                    <option value="sedan">Sedan (₹15/km | ₹14/km Round)</option>
-                    <option value="ertiga">SUV Ertiga (₹20/km | ₹19/km Round)</option>
-                  </select>
+              <div class="form-group">
+                <label>Select Vehicle</label>
+                <div class="vehicle-pills">
+                  <button type="button" id="btnSedan" class="vehicle-pill" data-vehicle="Sedan">
+                    <strong>Sedan</strong>
+                    <span>₹15/km One-Way &bull; ₹14/km Round</span>
+                  </button>
+                  <button type="button" id="btnErtiga" class="vehicle-pill" data-vehicle="SUV Ertiga">
+                    <strong>SUV Ertiga</strong>
+                    <span>₹20/km One-Way &bull; ₹19/km Round</span>
+                  </button>
                 </div>
               </div>
 
               <div class="fare-box">
                 <div>
-                  <div style="font-size:0.78rem; color:var(--text-muted);">Estimated Fare (incl. ₹500 Driver Bata)</div>
-                  <div id="fareEstimate" style="font-family:'Syne',sans-serif; font-size:1.5rem; font-weight:800; color:var(--gold-bright);">₹2,000</div>
-                  <div style="font-size:0.74rem; color:var(--text-muted);">250 km coverage &bull; Toll &amp; permit extra</div>
+                  <div id="rateSummary" style="font-size:0.86rem; font-weight:700; color:var(--gold-bright);">Select a vehicle to see per-km rate</div>
+                  <div style="font-size:0.78rem; color:var(--text-muted); margin-top:2px;">Fare will be confirmed on WhatsApp &bull; ₹500 Driver Bata &bull; Toll &amp; permit extra</div>
                 </div>
               </div>
 
               <label style="display:flex; align-items:flex-start; gap:8px; margin-top:12px; font-size:0.8rem; color:var(--text-muted); cursor:pointer;">
                 <input id="consentCheck" type="checkbox" required style="margin-top:3px;" />
-                <span>I agree to the <a href="#legal" style="text-decoration:underline; color:var(--gold-bright);">Privacy Policy &amp; Terms</a> and consent to be contacted via WhatsApp/Call.</span>
+                <span>I agree to the <a href="#legal" style="text-decoration:underline; color:var(--gold-bright);">Privacy Policy &amp; Terms</a> and consent to my booking details being shared with drivers.</span>
               </label>
 
               <div class="step-actions">
                 <button type="button" class="btn btn-outline" onclick="goStep(2)">&larr; Back</button>
-                <button type="submit" class="btn btn-whatsapp">Send to WhatsApp</button>
+                <button type="submit" id="submitBookingBtn" class="btn btn-whatsapp" disabled>Send to WhatsApp</button>
               </div>
             </div>
           </form>
@@ -670,7 +693,7 @@
             <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:14px;">
               24/7 punctual airport transfers from Hosur to Bengaluru (BLR) and Chennai (MAA) airports.
             </p>
-            <a href="https://wa.me/917550391290?text=Hi%2C%20I%27d%20like%20to%20book%20a%20cab." target="_blank" rel="noopener noreferrer" class="btn btn-gold">Book Airport Cab</a>
+            <a href="https://wa.me/916379709185?text=Hi%2C%20I%27d%20like%20to%20book%20a%20cab." target="_blank" rel="noopener noreferrer" class="btn btn-gold">Book Airport Cab</a>
           </article>
 
           <article class="glass-card card-pad">
@@ -679,7 +702,7 @@
             <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:14px;">
               Family &amp; temple tour packages across Tamil Nadu, Karnataka, and Kerala.
             </p>
-            <a href="https://wa.me/917550391290?text=Hi%2C%20I%27d%20like%20to%20book%20a%20cab." target="_blank" rel="noopener noreferrer" class="btn btn-outline">Enquire Package</a>
+            <a href="https://wa.me/916379709185?text=Hi%2C%20I%27d%20like%20to%20book%20a%20cab." target="_blank" rel="noopener noreferrer" class="btn btn-outline">Enquire Package</a>
           </article>
         </div>
       </div>
@@ -719,7 +742,7 @@
             <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:14px;">
               Monthly or on-demand cab requirements for companies in Hosur &amp; SIPCOT.
             </p>
-            <a href="https://wa.me/917550391290?text=Hi%2C%20I%27d%20like%20to%20book%20a%20cab.%20(Corporate%20Booking%20Enquiry)" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Corporate Enquiry</a>
+            <a href="https://wa.me/916379709185?text=Hi%2C%20I%27d%20like%20to%20book%20a%20cab.%20(Corporate%20Booking%20Enquiry)" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Corporate Enquiry</a>
           </article>
 
           <article class="glass-card card-pad">
@@ -728,7 +751,7 @@
             <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:14px;">
               Own a well-maintained Sedan or Ertiga? Attach your vehicle with M.U. Cabs.
             </p>
-            <a href="https://wa.me/917550391290?text=Hi%2C%20I%27d%20like%20to%20attach%20my%20vehicle%20with%20M.U.%20Cabs." target="_blank" rel="noopener noreferrer" class="btn btn-outline">Driver / Vehicle Enquiry</a>
+            <a href="https://wa.me/916379709185?text=Hi%2C%20I%27d%20like%20to%20attach%20my%20vehicle%20with%20M.U.%20Cabs." target="_blank" rel="noopener noreferrer" class="btn btn-outline">Driver / Vehicle Enquiry</a>
           </article>
         </div>
       </div>
@@ -765,7 +788,7 @@
           </details>
           <details class="faq-item">
             <summary>Privacy Policy &amp; Terms</summary>
-            <p>Your booking details (pickup, drop, date, time) are used only to coordinate your cab ride via WhatsApp or phone. We do not sell or share your personal details with third parties.</p>
+            <p>Your booking details (name, gender, pickup, drop, date, time, seats, and vehicle) are used to coordinate your cab ride and may be shared with our drivers. We do not sell your personal details to third parties.</p>
           </details>
         </div>
       </div>
@@ -782,7 +805,7 @@
           <iframe class="map-frame" title="M.U. Cabs Hosur Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Hosur,Tamil+Nadu&output=embed"></iframe>
           <div style="margin-top:16px; display:flex; flex-wrap:wrap; justify-content:center; gap:20px; font-size:0.9rem; color:var(--text-muted);">
             <span><strong>Location:</strong> Hosur, Tamil Nadu</span>
-            <span><strong>Phone / WhatsApp:</strong> +91 7550391290</span>
+            <span><strong>Customer Care / Contact Us:</strong> +91 63797 09185</span>
           </div>
         </div>
       </div>
@@ -796,13 +819,13 @@
   </footer>
 
   <!-- Desktop Floating WhatsApp -->
-  <a href="https://wa.me/917550391290?text=Hi%2C%20I%27d%20like%20to%20book%20a%20cab." target="_blank" rel="noopener noreferrer" class="desktop-wa-float">
+  <a href="https://wa.me/916379709185?text=Hi%2C%20I%27d%20like%20to%20book%20a%20cab." target="_blank" rel="noopener noreferrer" class="desktop-wa-float">
     WhatsApp Us
   </a>
 
   <!-- 7. Mobile Sticky Call & Book Now -->
   <div class="mobile-bar" role="region" aria-label="Quick Contact">
-    <a href="tel:+917550391290" class="btn btn-gold">Call Now</a>
+    <a href="tel:+916379709185" class="btn btn-gold">Call Now</a>
     <a href="#book" class="btn btn-whatsapp">Book Now</a>
   </div>
 
@@ -848,39 +871,90 @@
       if (pickupDateEl.value) returnDateEl.setAttribute('min', pickupDateEl.value);
     });
 
-    // Seat Pills (Fix 1: 7 seats -> Ertiga only, Sedan disabled)
-    let selectedSeats = '4';
-    const vehicleSelect = document.getElementById('vehicleSelect');
-    const sedanOpt = vehicleSelect.querySelector('option[value="sedan"]');
-    document.querySelectorAll('.seat-pill').forEach(function (pill) {
+    // Gender Pills (none preselected)
+    let selectedGender = '';
+    document.querySelectorAll('.gender-pill').forEach(function (pill) {
       pill.addEventListener('click', function () {
-        document.querySelectorAll('.seat-pill').forEach(p => p.classList.remove('active'));
+        document.querySelectorAll('.gender-pill').forEach(p => p.classList.remove('active'));
         pill.classList.add('active');
-        selectedSeats = pill.getAttribute('data-seats');
-        if (selectedSeats === '7') {
-          vehicleSelect.value = 'ertiga';
-          sedanOpt.disabled = true;
-        } else {
-          sedanOpt.disabled = false;
-        }
-        updateFare();
+        selectedGender = pill.getAttribute('data-gender');
+        setErr('errGender', false);
       });
     });
 
-    // Step Validation Helpers (Fix 2)
+    // Vehicle Pills (none preselected)
+    let selectedVehicle = '';
+    const btnSedan = document.getElementById('btnSedan');
+    const btnErtiga = document.getElementById('btnErtiga');
+    const rateSummary = document.getElementById('rateSummary');
+    const consentCheck = document.getElementById('consentCheck');
+    const submitBookingBtn = document.getElementById('submitBookingBtn');
+
+    function updateSubmitState() {
+      submitBookingBtn.disabled = !(selectedVehicle && consentCheck.checked);
+    }
+
+    function updateRateSummary() {
+      if (!selectedVehicle) {
+        rateSummary.textContent = 'Select a vehicle to see per-km rate';
+        return;
+      }
+      if (selectedVehicle === 'Sedan') {
+        rateSummary.textContent = 'Sedan: ₹15/km One-Way | ₹14/km Round Trip';
+      } else {
+        rateSummary.textContent = 'SUV Ertiga: ₹20/km One-Way | ₹19/km Round Trip';
+      }
+    }
+
+    [btnSedan, btnErtiga].forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        if (btn.disabled) return;
+        [btnSedan, btnErtiga].forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        selectedVehicle = btn.getAttribute('data-vehicle');
+        updateRateSummary();
+        updateSubmitState();
+      });
+    });
+
+    consentCheck.addEventListener('change', updateSubmitState);
+
+    // Seat Pills (7 seats disables Sedan)
+    let selectedSeats = '4';
+    document.querySelectorAll('.seat-pill[data-seats]').forEach(function (pill) {
+      pill.addEventListener('click', function () {
+        document.querySelectorAll('.seat-pill[data-seats]').forEach(p => p.classList.remove('active'));
+        pill.classList.add('active');
+        selectedSeats = pill.getAttribute('data-seats');
+        if (selectedSeats === '7') {
+          btnSedan.disabled = true;
+          if (selectedVehicle === 'Sedan') {
+            btnSedan.classList.remove('active');
+            selectedVehicle = '';
+            updateRateSummary();
+            updateSubmitState();
+          }
+        } else {
+          btnSedan.disabled = false;
+        }
+      });
+    });
+
+    // Step Validation Helpers
     function setErr(id, show) {
       const el = document.getElementById(id);
       if (el) el.classList.toggle('visible', show);
     }
 
     function validateStep1() {
+      const n = document.getElementById('custName').value.trim();
       const p = document.getElementById('pickupLoc').value.trim();
       const d = document.getElementById('dropLoc').value.trim();
-      const km = parseFloat(document.getElementById('estKm').value);
+      setErr('errCustName', !n);
+      setErr('errGender', !selectedGender);
       setErr('errPickupLoc', !p);
       setErr('errDropLoc', !d);
-      setErr('errEstKm', isNaN(km) || km < 1);
-      return Boolean(p && d && !isNaN(km) && km >= 1);
+      return Boolean(n && selectedGender && p && d);
     }
 
     function validateStep2() {
@@ -915,27 +989,6 @@
       });
     };
 
-    // Fare Estimate (Fix 3: Local Hourly & Airport show confirmation message)
-    const estKm = document.getElementById('estKm');
-    const fareEstimate = document.getElementById('fareEstimate');
-    function updateFare() {
-      if (selectedTrip === 'Local Hourly' || selectedTrip === 'Airport') {
-        fareEstimate.textContent = 'Fare will be confirmed on WhatsApp';
-        fareEstimate.style.fontSize = '1.05rem';
-        return;
-      }
-      fareEstimate.style.fontSize = '1.5rem';
-      const km = Math.max(1, parseFloat(estKm.value) || 0);
-      const v = vehicleSelect.value;
-      const isRound = selectedTrip === 'Round Trip';
-      const rate = v === 'sedan' ? (isRound ? 14 : 15) : (isRound ? 19 : 20);
-      const total = Math.round(km * rate + 500);
-      fareEstimate.textContent = '₹' + total.toLocaleString('en-IN');
-    }
-    estKm.addEventListener('input', updateFare);
-    vehicleSelect.addEventListener('change', updateFare);
-    updateFare();
-
     // Popular Places quick-fill
     document.querySelectorAll('.place-btn').forEach(function (btn) {
       btn.addEventListener('click', function () {
@@ -950,29 +1003,30 @@
     // Booking Form Submit -> WhatsApp
     document.getElementById('bookingForm').addEventListener('submit', function (e) {
       e.preventDefault();
+      if (!selectedVehicle || !consentCheck.checked) return;
+      const name = document.getElementById('custName').value.trim();
       const pickup = document.getElementById('pickupLoc').value.trim();
       const drop = document.getElementById('dropLoc').value.trim();
-      const km = estKm.value;
       const pDate = pickupDateEl.value;
       const pTime = document.getElementById('pickupTime').value;
       const rDate = returnDateEl.value;
       const rTime = document.getElementById('returnTime').value;
-      const vehicle = vehicleSelect.options[vehicleSelect.selectedIndex].text;
 
       let msg =
         "Hi, I'd like to book a cab.\n\n" +
         "*M.U. Cabs Booking*\n" +
+        "Name: " + name + "\n" +
+        "Gender: " + selectedGender + "\n" +
         "Trip: " + selectedTrip + "\n" +
         "Pickup: " + pickup + "\n" +
         "Drop: " + drop + "\n" +
-        "Distance: " + km + " km\n" +
         "Pickup: " + pDate + " " + pTime + "\n";
       if (selectedTrip === 'Round Trip' && rDate) {
         msg += "Return: " + rDate + " " + rTime + "\n";
       }
-      msg += "Seats: " + selectedSeats + "\nVehicle: " + vehicle + "\nEstimate: " + fareEstimate.textContent + " (Toll & permit extra)";
+      msg += "Seats: " + selectedSeats + "\nVehicle: " + selectedVehicle + "\nFare will be confirmed on WhatsApp";
 
-      window.open("https://wa.me/917550391290?text=" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
+      window.open("https://wa.me/916379709185?text=" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
     });
 
     // Tamil / English Switch (Fix 8: textContent for plain strings)
@@ -984,7 +1038,7 @@
         hero_badge: "24/7 All Over India Service",
         hero_title: 'Your Journey, <span class="text-gold">Our Responsibility.</span>',
         hero_sub: "Travel smart with M.U. Cabs in Hosur, Tamil Nadu. Clean Sedan and SUV Ertiga cabs for one-way, round trip, local hourly, airport transfers, and tour packages.",
-        btn_wa: "WhatsApp +91 7550391290", btn_call: "Call +91 7550391290",
+        btn_wa: "WhatsApp +91 63797 09185", btn_call: "Call +91 63797 09185",
         tariff_title: 'Full <span class="text-gold">Tariff Cards</span>'
       },
       ta: {
@@ -993,7 +1047,7 @@
         hero_badge: "24/7 இந்தியா முழுவதும் சேவை",
         hero_title: 'உங்கள் பயணம், <span class="text-gold">எங்கள் பொறுப்பு.</span>',
         hero_sub: "ஓசூரில் உள்ள M.U. Cabs உடன் பாதுகாப்பான பயணம். உள்ளூர், வெளியூர், விமான நிலையம் மற்றும் சுற்றுலா பயணங்களுக்கு செடான் மற்றும் எர்டிகா கார்கள்.",
-        btn_wa: "வாட்ஸ்அப் +91 7550391290", btn_call: "அழைக்க +91 7550391290",
+        btn_wa: "வாட்ஸ்அப் +91 63797 09185", btn_call: "அழைக்க +91 63797 09185",
         tariff_title: 'முழு <span class="text-gold">கட்டண பட்டியல்</span>'
       }
     };

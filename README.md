@@ -4,7 +4,8 @@ A clean, responsive website for **JOJO Digital** — a one-person agentic AI fre
 
 ## Live Website
 
-**https://srikumarm8248-droid.github.io/jojo-digital/**
+- **JOJO Digital:** https://srikumarm8248-droid.github.io/jojo-digital/
+- **M.U. Cabs (Hosur):** https://srikumarm8248-droid.github.io/jojo-digital/mu-cabs/
 
 ## Features
 
